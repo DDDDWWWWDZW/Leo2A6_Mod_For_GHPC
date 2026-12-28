@@ -40,6 +40,10 @@ Bin\Mods\
 - Independent suspension and tracks, pivot steering, moving antennas and brake lights
 - 61 t, 1,500 hp, four forward gears and two reverse gears. Configured top speeds are 62 km/h forward and 28 km/h in reverse.
 
+<img width="2559" height="1439" alt="image" src="https://github.com/user-attachments/assets/8cd97be7-0ab5-4743-aa87-d3c6a70e2d76" />
+<img width="2559" height="1439" alt="image" src="https://github.com/user-attachments/assets/61c91d5b-9e24-47df-825b-ba1b90730839" />
+
+
 ## Commander controls
 
 | Default control | Action |
